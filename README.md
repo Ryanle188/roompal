@@ -7,8 +7,8 @@ RoomPal sits on your desk, measures the room's **temperature** and **light**, an
 | Mood | Meaning | LEDs | LCD |
 |---|---|---|---|
 | :) Comfy | temperature and light both in range | green | `:) Comfy` |
-| :\| So-so | one of them out of range | red + green (yellow) | `:\| So-so` |
-| :( Uncomfy | both out of range | red, plus 3 beeps | `:( Uncomfy` |
+| :\| So-so | one of them out of range | red + green (yellow), 3 beeps | `:\| So-so` |
+| :( Uncomfy | both out of range | red, beeps until fixed, reset or muted | `:( Uncomfy` |
 
 You can watch a live dashboard over SSH, type commands to change the comfort limits, and press the button to flip through the LCD screens (hold it to mute). Every minute RoomPal adds a row to `roompal_log.csv`.
 
